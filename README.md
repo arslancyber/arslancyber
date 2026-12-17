@@ -12,6 +12,11 @@ I'm an IT Trainee at Akhuwat University, Kasur, working hands-on with endpoint m
 - Trace cables, map patch panels, and troubleshoot LAN/WAN connectivity
 - Install and support CCTV, and work with ADManager and PaperCut MF
 
+## Featured Projects
+
+- **[Sophos Firewall on VMware Workstation](https://github.com/arslancyber/sophos-firewall-vmware-installation)** — Sophos Firewall (SFOS 22.0.3) on VMware Workstation, WAN PortB DHCP, LAN 172.16.16.16 on VMnet2, with a Windows 10 client behind the firewall. Full lab guide with screenshots.
+- **[Windows 10 on VMware Workstation Pro 17](https://github.com/arslancyber/windows-10-vmware-workstation-installation)** — Windows 10 Pro installed in VMware Workstation Pro 17: 4 GB RAM, 2 CPUs, 60 GB disk, NAT network. Step-by-step guide with 19 screenshots.
+
 ## Tools & Technologies
 `Windows Server` `Windows 10` `Windows 11` `Active Directory` `ManageEngine Endpoint Central` `Ubuntu / Linux` `WSL` `Cisco Packet Tracer` `DHCP` `TCP/IP` `LAN / WAN` `Sophos Firewall` `CCTV` `ADManager` `PaperCut MF` `Python` `SQL` `Oracle Database` `JavaScript` `C++`
 
