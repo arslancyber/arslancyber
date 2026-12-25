@@ -27,3 +27,8 @@ Akhuwat College, Mustafabad, Kasur
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/arslandecode
 - Location: Lahore, Punjab, Pakistan
+
+## Certifications
+
+- **Certificate of Completion – WazuGuardix Three-Day Cybersecurity Bootcamp 2026** — WazuGuardix
+
