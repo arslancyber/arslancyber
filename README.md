@@ -32,3 +32,6 @@ Akhuwat College, Mustafabad, Kasur
 
 - **Certificate of Completion – WazuGuardix Three-Day Cybersecurity Bootcamp 2026** — WazuGuardix
 
+
+![WazuGuardix Three-Day Cybersecurity Bootcamp 2026 Certificate](wazuguardix-cybersecurity-bootcamp-2026-certificate.jpg)
+
