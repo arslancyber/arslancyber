@@ -29,6 +29,16 @@ Akhuwat College, Mustafabad, Kasur
 - LinkedIn: https://www.linkedin.com/in/arslandecode
 - Location: Lahore, Punjab, Pakistan
 
+## SOC Learning — LetsDefend
+
+I am building my SOC analyst foundation through hands-on learning on [LetsDefend](https://letsdefend.io/). Courses I have completed so far:
+
+- **Introduction to SOC** (completed December 12, 2026) — SOC structure and analyst responsibilities, SIEM and log monitoring, and the difference between alerts and incidents.
+- **Linux for Blue Team** (completed December 15, 2026) — Linux file and log commands, permissions, users and groups, processes, network checks, services, and cron from a defender's point of view.
+- **Network Protocols** (100% complete, December 22, 2026) — Introduction to Network Protocols, TCP (parts 1 and 2), UDP, DNS (parts 1 and 2), Telnet, and the final quiz.
+
+Currently continuing with daily SOC beginner practice: networking basics, Windows and Linux logs, SIEM alert investigation, and phishing/email analysis.
+
 ## Certifications
 
 - **Certificate of Completion – WazuGuardix Three-Day Cybersecurity Bootcamp 2026** — WazuGuardix
