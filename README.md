@@ -33,6 +33,8 @@ Akhuwat College, Mustafabad, Kasur
 
 I am building my SOC analyst foundation through hands-on learning on [LetsDefend](https://letsdefend.io/). Courses I have completed so far:
 
+My notes for these courses: [letsdefend-soc-learning](https://github.com/arslancyber/letsdefend-soc-learning)
+
 - **Introduction to SOC** (completed December 12, 2026) — SOC structure and analyst responsibilities, SIEM and log monitoring, and the difference between alerts and incidents.
 - **Linux for Blue Team** (completed December 15, 2026) — Linux file and log commands, permissions, users and groups, processes, network checks, services, and cron from a defender's point of view.
 - **Network Protocols** (100% complete, December 22, 2026) — Introduction to Network Protocols, TCP (parts 1 and 2), UDP, DNS (parts 1 and 2), Telnet, and the final quiz.
