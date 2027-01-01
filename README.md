@@ -41,8 +41,10 @@ My notes for these courses: [letsdefend-soc-learning](https://github.com/arslanc
 - **Network Protocols** (100% complete, December 22, 2026) — Introduction to Network Protocols, TCP (parts 1 and 2), UDP, DNS (parts 1 and 2), Telnet, and the final quiz.
 - **Introduction to Cryptology** (completed December 28, 2026, including the final quiz) — symmetric and asymmetric encryption, hash functions and integrity, digital signatures, and common cryptographic attacks.
 - **Network Fundamentals** (completed, including the final quiz) — LAN and WAN, network devices, the OSI and TCP/IP models, IP and MAC addressing, TCP and UDP, ports, and network protocols.
-
+- **Malware Analysis Fundamentals** (completed January 1, 2027, including the final quiz) — static and dynamic analysis, hashes and strings, disassemblers and decompilers, sandbox analysis with ANY.RUN, and extracting indicators of compromise.
+  
 Currently continuing with daily SOC beginner practice: networking basics, Windows and Linux logs, SIEM alert investigation, and phishing/email analysis.
+
 
 ## Certifications
 
@@ -50,4 +52,3 @@ Currently continuing with daily SOC beginner practice: networking basics, Window
 
 
 ![WazuGuardix Three-Day Cybersecurity Bootcamp 2026 Certificate](wazuguardix-cybersecurity-bootcamp-2026-certificate.jpg)
-
