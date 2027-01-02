@@ -14,6 +14,8 @@ I'm an IT Trainee at Akhuwat University, Kasur, working hands-on with endpoint m
 
 ## Featured Projects
 
+- **[Windows PowerShell Logging Lab (Group Policy)](https://github.com/arslancyber/windows-powershell-logging-lab)** — Enabling Module Logging and Script Block Logging via Group Policy, then verifying Event IDs 4103 and 4104 in Event Viewer.
+
 - **[Sophos Firewall on VMware Workstation](https://github.com/arslancyber/sophos-firewall-vmware-installation)** — Sophos Firewall (SFOS 22.0.3) on VMware Workstation, WAN PortB DHCP, LAN 172.16.16.16 on VMnet2, with a Windows 10 client behind the firewall. Full lab guide with screenshots.
 - **[Windows 10 on VMware Workstation Pro 17](https://github.com/arslancyber/windows-10-vmware-workstation-installation)** — Windows 10 Pro installed in VMware Workstation Pro 17: 4 GB RAM, 2 CPUs, 60 GB disk, NAT network. Step-by-step guide with 19 screenshots.
 - **[Wazuh SIEM Home Lab](https://github.com/arslancyber/wazuh-5-siem-home-lab)** — Wazuh 5.0.0 SIEM home lab in VMware with a Kali Linux agent, File Integrity Monitoring, Threat Hunting and failed SSH login detection.
